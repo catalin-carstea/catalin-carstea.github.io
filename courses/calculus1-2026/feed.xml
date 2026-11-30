@@ -6,8 +6,15 @@
     <description>New homework, lecture notes, and announcements for Cătălin I. Cârstea’s Calculus A (I) class at National Yang Ming Chiao Tung University.</description>
     <language>en</language>
     <atom:link href="https://catalin-carstea.github.io/courses/calculus1-2026/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 26 Nov 2026 22:43:18 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:20:50 +0800</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Lecture 22 notes, Homework 21, and Quiz 18–19 solutions posted</title>
+      <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#homework</link>
+      <guid isPermaLink="false">calculus1-2026:2026-11-30:lecture-22-homework-21-quiz-18-19-solutions</guid>
+      <pubDate>Mon, 30 Nov 2026 18:20:50 +0800</pubDate>
+      <description><![CDATA[<p>Lecture 22 student notes on arc length, Homework 21 for Thursday, December 3, 2026, and solutions to Quizzes 18 and 19 are available. The “Covered in class” practice selection now includes arc length.</p><ul><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/lecture-22-arc-length-student.pdf">Lecture 22: Arc length (PDF)</a></li><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/homework-21.pdf">Homework 21 (PDF)</a></li><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/quiz-18-solutions.pdf">Quiz 18 solutions (PDF)</a></li><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/quiz-19-solutions.pdf">Quiz 19 solutions (PDF)</a></li><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/practice/">Exam practice</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Lecture 21 notes and Homework 20 posted</title>
       <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#homework</link>
