@@ -6,8 +6,15 @@
     <description>New homework, lecture notes, and announcements for Cătălin I. Cârstea’s Calculus A (I) class at National Yang Ming Chiao Tung University.</description>
     <language>en</language>
     <atom:link href="https://catalin-carstea.github.io/courses/calculus1-2026/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 21:02:21 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:06:01 +0800</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Quiz 20 and 21 solutions posted</title>
+      <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#quiz-solutions</link>
+      <guid isPermaLink="false">calculus1-2026:2026-12-04:quiz-20-21-solutions</guid>
+      <pubDate>Fri, 04 Dec 2026 23:06:01 +0800</pubDate>
+      <description><![CDATA[<p>Solutions to Quizzes 20 and 21 are available. Each PDF includes the complete quiz questions and worked solutions.</p><ul><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/quiz-20-solutions.pdf">Quiz 20 solutions (PDF)</a></li><li><a href="https://catalin-carstea.github.io/courses/calculus1-2026/quiz-21-solutions.pdf">Quiz 21 solutions (PDF)</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Lecture 23 notes, Homework 22, and Homework 12–22 solutions posted</title>
       <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#homework</link>
