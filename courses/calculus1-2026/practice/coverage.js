@@ -1,7 +1,7 @@
 "use strict";
 
 // Generated from confirmed Calculus teaching records.
-const coverageThrough = "Lecture 22 · Nov 30";
+const coverageThrough = "Lecture 23 · Dec 3";
 const coveredTopics = new Set([
   "Exponential, logarithmic and inverse functions",
   "Finite and one-sided limits",
@@ -26,7 +26,8 @@ const coveredTopics = new Set([
   "Trigonometric substitution",
   "Partial fractions",
   "Improper integrals",
-  "Arc length"
+  "Arc length",
+  "Surface area of revolution"
 ]);
 // End of generated coverage.
 
