@@ -266,3 +266,4 @@ details.cv-details[open] summary { margin-bottom:18px; }
   .course-outline-table tfoot td:first-child { display: none; }
   .outline-mobile-label { display: inline; }
 }
+#github .paper-title { overflow-wrap: anywhere; }
