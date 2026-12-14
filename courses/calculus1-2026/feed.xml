@@ -6,8 +6,15 @@
     <description>New homework, lecture notes, and announcements for Cătălin I. Cârstea’s Calculus A (I) class at National Yang Ming Chiao Tung University.</description>
     <language>en</language>
     <atom:link href="https://catalin-carstea.github.io/courses/calculus1-2026/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 23:06:01 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:11:44 +0800</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Final exam on December 23 in A213</title>
+      <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#assessment</link>
+      <guid isPermaLink="false">calculus1-2026:2026-12-14:final-exam-time-location</guid>
+      <pubDate>Mon, 14 Dec 2026 12:11:44 +0800</pubDate>
+      <description><![CDATA[<p>The departmental Calculus final exam for course 564004 will take place on Wednesday, December 23, 2026, from 15:30 to 17:30 in Room A213, Assembly Building 1 (綜合一館).</p><p><a href="https://catalin-carstea.github.io/courses/calculus1-2026.html#assessment">View assessment information</a></p>]]></description>
+    </item>
     <item>
       <title>Quiz 20 and 21 solutions posted</title>
       <link>https://catalin-carstea.github.io/courses/calculus1-2026.html#quiz-solutions</link>
